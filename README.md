@@ -4,7 +4,7 @@ Electron/React POS with products, suppliers, purchases, recipe-linked sales, rep
 
 ## Contribution
 
-Application workflow and interface implementation, iteration, local packaging and validation in the owner's project collection. This private source snapshot is prepared for portfolio organization; commercial client claims and sole-authorship claims are not inferred.
+Application workflow and interface implementation, iteration, local packaging and validation in the owner's project collection. This source snapshot is prepared for portfolio organization; commercial client claims and sole-authorship claims are not inferred.
 
 ## Local setup
 
@@ -20,4 +20,4 @@ Vite production build passed in an isolated audit output folder. The Electron ru
 
 ## Sharing
 
-Private source only. The owner confirmed permission for private client-project uploads on 2 December 2026. Public visibility, external collaborator access and client records are not authorized. Existing application records remain outside this package.
+Published as a source portfolio snapshot at the owner's request. Production credentials, staff access files and client databases are excluded. No license grant is implied beyond the repository's stated license, if any.
